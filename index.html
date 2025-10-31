@@ -168,19 +168,24 @@
         </div>
 
         <div class="col-md-5">
-          <form id="contactForm" class="contact-form">
+          <form action="https://formsubmit.co/khresnas.r@gmail.com" method="POST" class="contact-form">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://khresna-portfolio.vercel.app/thanks.html">
+          
             <div class="mb-3">
-              <input type="text" class="form-control" id="name" placeholder="Nama Anda" required>
+              <input type="text" class="form-control" name="name" placeholder="Nama Anda" required>
             </div>
             <div class="mb-3">
-              <input type="email" class="form-control" id="email" placeholder="Email Anda" required>
+              <input type="email" class="form-control" name="email" placeholder="Email Anda" required>
             </div>
             <div class="mb-3">
-              <textarea class="form-control" id="message" rows="4" placeholder="Pesan Anda" required></textarea>
+              <textarea class="form-control" name="message" rows="4" placeholder="Pesan Anda" required></textarea>
             </div>
             <button type="submit" class="btn btn-gradient w-100">Kirim Pesan</button>
           </form>
         </div>
+
       </div>
     </div>
   </section>
